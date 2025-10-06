@@ -1,0 +1,32 @@
+body {
+  margin: 20px;
+  font-family: "Courier New", Courier, monospace;
+}
+
+.profile-card {
+  margin: 0 auto;
+  width: 400px;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  text-align: center;
+  background: #03045e;
+  color: #caf0f8;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  border-bottom: 3px solid #6308ff;
+}
+
+.profile-image {
+  width: 150px;
+  height: 150px;
+  border-radius: 5px;
+  overflow: hidden;
+  object-fit: cover;
+  object-position: center;
+}
+
+.phone {
+  font-weight: bold;
+}
